@@ -32,7 +32,7 @@ It will generate Xcode workspace file (`.xcworkspace`).
 
     $ open <YourProjectName>.xcworkspace
 
-## Step 4: Dive In!
+## Step 4: Use it!
 
 At this point, everything's in place for you to start using GPlaceAPI. Just `#import` the headers for the classes you need and get to it!
 
