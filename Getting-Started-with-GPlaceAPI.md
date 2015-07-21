@@ -22,7 +22,7 @@ Once you have created Podfile, Copy and paste the following lines into the TextE
     
     source 'https://github.com/CocoaPods/Specs.git'
     platform :ios, '7.0'
-    pod 'GPlaceAPI', '~> 1.0'
+    pod 'GPlaceAPI', '~> 1.0.1'
 
 ## Step 3: Install Dependencies
 
